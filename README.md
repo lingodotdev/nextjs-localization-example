@@ -16,7 +16,7 @@ Demonstrates localizing a Next.js (Pages Router) app at the **source level** wit
 ## Quick start
 
 ```bash
-npm install
+pnpm install
 
 # Authenticate and link this repo to your engine
 lingo login
@@ -29,7 +29,7 @@ lingo extract
 lingo push --wait
 
 # 3. Run it, then visit /, /es, /fr, /de
-npm run dev
+pnpm dev
 ```
 
 Catalogs are committed under `locales/`. This repo ships fully translated. After you add or edit an `l.text(...)` call, re-run `lingo extract` then `lingo push --wait`. To bootstrap a brand-new locale, add it to both `next.config.ts` and `.lingo/config.json`, then run `lingo push --backfill-missing`.
