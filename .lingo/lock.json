@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": {
+    "locales/de.jsonc": {
+      "sha256": "90d921db2be94ab8991204378e35fab460438e02fa599aeb66f0169a2c48ec34"
+    },
+    "locales/en.jsonc": {
+      "sha256": "127ff5cf9ec912a4091d84c82da0af364b39de9ca888059f74fb2da04555df6b"
+    },
+    "locales/es.jsonc": {
+      "sha256": "fe5dadba7061196b88440eddd98c3df941c082b06054fc7370d4a79bea2e3024"
+    },
+    "locales/fr.jsonc": {
+      "sha256": "dca7cf322dea05a3fac3d26554fba2e98c556a76e415660e372a994e12eff7f2"
+    }
+  }
+}

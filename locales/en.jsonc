@@ -1,0 +1,49 @@
+{
+  /*
+   * @context Footer note showing the current user
+   * @src src/pages/index.tsx:44
+   */
+  "CTuOXtci": "Signed in as {name}",
+
+  /*
+   * @context App name shown in the header
+   * @src src/pages/index.tsx:18
+   */
+  "Dzx8lCJE": "Ledger",
+
+  /*
+   * @context Accessible label for the language switcher
+   * @src src/pages/index.tsx:22
+   */
+  "Ewv5tSlN": "Change language",
+
+  /*
+   * @context Feature bullet
+   * @src src/pages/index.tsx:39
+   */
+  "lzcIsb82": "Automatic currency conversion.",
+
+  /*
+   * @context Heading for the features section
+   * @src src/pages/index.tsx:36
+   */
+  "pEPGqvE2": "Why Ledger",
+
+  /*
+   * @context Feature bullet
+   * @src src/pages/index.tsx:38
+   */
+  "syJpBAj8": "One dashboard for every account.",
+
+  /*
+   * @context Hero tagline under the app title
+   * @src src/pages/index.tsx:32
+   */
+  "UZZbtxnd": "Track every expense, in every currency.",
+
+  /*
+   * @context Primary call-to-action button
+   * @src src/pages/index.tsx:33
+   */
+  "YzlSjuR7": "Get started"
+}

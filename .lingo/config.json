@@ -1,0 +1,16 @@
+{
+  "sourceLocale": "en",
+  "targetLocales": [
+    "es",
+    "fr",
+    "de"
+  ],
+  "files": [
+    {
+      "pattern": "locales/en.jsonc"
+    }
+  ],
+  "i18n": {
+    "messagesPath": "locales"
+  }
+}
