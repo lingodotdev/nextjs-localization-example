@@ -10,7 +10,7 @@ Demonstrates localizing a Next.js (Pages Router) app at the **source level** wit
 - `src/pages/index.tsx` — page UI with `useLingo().text(...)`, `withLingoProps({ route })`, and a locale switcher (`useLocaleSwitch`)
 - `next.config.ts` — Next.js i18n routing
 - `locales/*.jsonc` — extracted (`en`) and translated (`es`/`fr`/`de`) catalogs
-- `lingo.d.ts` — generated types that make `context` required at compile time
+- `lingo.d.ts` — generated declarations that narrow `l.text()` to the extracted strings and their contexts
 - `.lingo/config.json` — Lingo.dev CLI configuration
 
 ## Quick start
@@ -40,10 +40,10 @@ Strings live in code, not in translation files:
 
 ```tsx
 const l = useLingo();
-<p>{l.text("Track every expense, in every currency.", { context: "Hero tagline" })}</p>
+<p>{l.text("Track every expense, in every currency.", { context: "Hero tagline under the app title" })}</p>;
 ```
 
-`lingo extract` scans the source, hashes each `(source + context)` pair into a stable key, and writes `locales/en.jsonc` plus `lingo.d.ts` (which makes `context` a required argument — TypeScript fails the build if you forget it). `lingo push` translates the catalog into `locales/<locale>.jsonc`.
+`lingo extract` scans the source, hashes each `(source + context)` pair into a stable key, and writes `locales/en.jsonc` plus `lingo.d.ts`. `context` is a required argument either way — what the generated declarations add is narrowing: `l.text()` only accepts strings you have extracted, each with the exact context it was extracted under, so a typo in either fails the build. `lingo push` translates the catalog into `locales/<locale>.jsonc`.
 
 At request time, `withLingoProps({ route })` loads the page's messages for the active locale (Next.js resolves the locale from the URL), and `withLingoApp` serves them to `useLingo()`. `LingoHead` emits `hreflang` tags, and `useLocaleSwitch` changes locale by navigating to the localized route.
 
