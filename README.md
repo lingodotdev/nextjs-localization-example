@@ -49,7 +49,7 @@ At request time, `withLingoProps({ route })` loads the page's messages for the a
 
 ## Automate in CI (optional)
 
-Want translations on every push or PR without running the CLI yourself? See the [CI/CD Workflows guide](https://lingo.dev/en/guides/ci-cd-workflows) — the Lingo.dev GitHub App translates automatically once installed.
+Want translations on every push or PR without running the CLI yourself? See the [CI/CD Workflows guide](https://lingo.dev/en/guides/ci-cd-workflows) — the Lingo.dev GitHub App translates automatically once installed. The App reads `engineId` from the committed `.lingo/config.json`, so run `lingo link` and commit the updated file before installing it.
 
 ## Locales
 
